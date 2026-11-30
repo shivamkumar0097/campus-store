@@ -58,7 +58,7 @@ curated for campus life.
 
 | | Feature | Details |
 |---|---|---|
-| 🛍️ | **Catalogue** | 20 products across four categories — Stationery, Tech Accessories, Books, College Merch |
+| 🛍️ | **Catalogue** | 20 products across 4 categories — Stationery, Tech Accessories, Books, College Merch |
 | 🔍 | **Live search** | Instant filter on product or category, with clear button |
 | ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
 | 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
