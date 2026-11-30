@@ -202,7 +202,7 @@ flowchart LR
 - Node.js **18+**
 - A free [Firebase](https://console.firebase.google.com) project (only for sign-in)
 
-### 1. Clone & install
+### 1. Download & install
 
 ```bash
 git clone https://github.com/shivamkumar0097/campus-store.git
