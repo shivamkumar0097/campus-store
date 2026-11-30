@@ -199,7 +199,7 @@ flowchart LR
 
 ### Prerequisites
 
-- Node.js **20+**
+- Node.js **18+**
 - A free [Firebase](https://console.firebase.google.com) project (only for sign-in)
 
 ### 1. Clone & install
