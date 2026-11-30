@@ -239,7 +239,7 @@ In Firebase Console → **Authentication** → **Sign-in method**:
 - ✅ **Email/Password**
 - ✅ **Google** (add your deployment domain to *Authorized domains*)
 
-### 4. Run it
+### 4. Launch it
 
 ```bash
 npm run dev      # http://localhost:5173
