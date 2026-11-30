@@ -197,7 +197,7 @@ flowchart LR
 
 ## 🚀 Getting Started
 
-### Requirements
+### Prerequisites
 
 - Node.js **18+**
 - A free [Firebase](https://console.firebase.google.com) project (only for sign-in)
