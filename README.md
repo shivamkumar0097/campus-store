@@ -63,7 +63,7 @@ curated for campus life.
 | ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
 | 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
 | 🛒 | **Cart** | Quantity stepper, remove, live subtotal + shipping logic |
-| 🎁 | **Free delivery meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
+| 🎁 | **Free shipping meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
 | 💖 | **Wishlist** | Save any product in one tap, persisted per account |
 | 🔐 | **Auth** | Email/password + Google login (Firebase Auth) |
 | 🧾 | **Checkout** | Shipping details, UPI/Card/COD, coupon `STUDENT15` (15% off), order confirmation |
