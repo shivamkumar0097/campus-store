@@ -64,7 +64,7 @@ curated for campus life.
 | 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
 | 🛒 | **Cart** | Quantity stepper, remove, live subtotal + shipping logic |
 | 🎁 | **Free delivery meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
-| 💖 | **Wishlist** | Save any product in one click, persisted per account |
+| 💖 | **Wishlist** | Save any product in one tap, persisted per account |
 | 🔐 | **Auth** | Email/password + Google login (Firebase Auth) |
 | 🧾 | **Checkout** | Shipping details, UPI/Card/COD, coupon `STUDENT15` (15% off), order confirmation |
 | 🔔 | **Toasts** | Custom toast system, `aria-live="polite"", auto-dismiss 2.6s |
