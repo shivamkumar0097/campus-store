@@ -232,7 +232,7 @@ VITE_FIREBASE_APP_ID=your_app_id
 > pages all function. Only sign-in, cart, wishlist and checkout are gated. The auth modal
 > shows a *"Firebase setup needed"* banner when keys are missing.
 
-### 3. Enable sign-in providers
+### 3. Enable login providers
 
 In Firebase Console → **Authentication** → **Sign-in method**:
 
