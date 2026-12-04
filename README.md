@@ -30,9 +30,9 @@ curated for campus life.
 
 ![Catalogue](docs/screenshots/03-catalogue.png)
 
-### Product details with reviews
+### Product detail with reviews
 
-![Product details](docs/screenshots/06-product-detail.png)
+![Product detail](docs/screenshots/06-product-detail.png)
 
 ### Cart & checkout
 
