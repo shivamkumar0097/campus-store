@@ -22,9 +22,9 @@ curated for campus life.
 
 ## 📸 Screenshots.
 
-### Home page
+### Landing page
 
-![Home page](docs/screenshots/01-home-hero.png)
+![Landing page](docs/screenshots/01-home-hero.png)
 
 ### Product catalogue — search, filter & sort
 
