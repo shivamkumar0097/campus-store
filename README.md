@@ -46,11 +46,11 @@ curated for campus life.
 |:--:|:--:|
 | ![Auth modal](docs/screenshots/07-auth-modal.png) | ![Wishlist](docs/screenshots/14-wishlist.png) |
 
-### Mobile
+### Mobile.
 
 | Home | Catalogue |
 |:--:|:--:|
-| ![Mobile home](docs/screenshots/15-mobile-home.png) | ![Mobile catalogue](docs/screenshots/16-mobile-catalogue.png) | 
+| ![Mobile. home](docs/screenshots/15-Mobile.-home.png) | ![Mobile. catalogue](docs/screenshots/16-Mobile.-catalogue.png) | 
 
 ---
 
@@ -68,7 +68,7 @@ curated for campus life.
 | 🔐 | **Auth** | Email/password + Google login (Firebase Auth) |
 | 🧾 | **Checkout** | Shipping details, UPI/Card/COD, coupon `STUDENT15` (15% off), order confirmation |
 | 🔔 | **Toasts** | Custom toast system, `aria-live="polite"", auto-dismiss 2.6s |
-| 📱 | **Responsive** | Mobile drawer nav, fluid grids, 16px fields (no iOS zoom) |
+| 📱 | **Responsive** | Mobile. drawer nav, fluid grids, 16px fields (no iOS zoom) |
 | ♿ | **Accessible** | Focus outlines, `prefers-reduced-motion`, ARIA roles on tabs/dialogs/toggles |
 | 🌗 | **Dark theme** | Lime `#c8f75c` on `#08080c`, violet secondary, per-category accent tints |
 | 🧭 | **Hash routing** | Zero-config static deploy — no server rewrite rules needed |
