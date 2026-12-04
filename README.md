@@ -46,7 +46,7 @@ curated for campus life.
 |:--:|:--:|
 | ![Auth modal](docs/screenshots/07-auth-modal.png) | ![Wishlist](docs/screenshots/14-wishlist.png) |
 
-### Mobile.
+### Mobile
 
 | Home | Catalogue |
 |:--:|:--:|
