@@ -61,7 +61,7 @@ curated for campus life.
 | 🛍️ | **Catalogue** | 20 products across 4 categories — stationary, tech Accessories, textbooks, College merch |
 | 🔍 | **Live search** | Instant filter on product or category, with clear button |
 | ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
-| 🗂️ | **Tabs** | Deep-linkable via `?category=`, shareable URLs |
+| 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
 | 🛒 | **Cart** | Quantity stepper, remove, live subtotal + shipping logic |
 | 🎁 | **Free delivery meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
 | 💖 | **Wishlist** | Save any product in one tap, persisted per account |
@@ -69,7 +69,7 @@ curated for campus life.
 | 🧾 | **Checkout** | Shipping details, UPI/Card/COD, coupon `STUDENT15` (15% off), order confirmation |
 | 🔔 | **Toasts** | Custom toast system, `aria-live="polite"", auto-dismiss 2.6s |
 | 📱 | **Responsive** | Mobile. drawer nav, fluid grids, 16px fields (no iOS zoom) |
-| ♿ | **Accessible** | Focus outlines, `prefers-reduced-motion`, ARIA roles on tabs/dialogs/toggles |
+| ♿ | **Accessible** | Focus outlines, `prefers-reduced-motion`, ARIA roles on Category tabs/dialogs/toggles |
 | 🌗 | **Dark theme** | Lime `#c8f75c` on `#08080c`, violet secondary, per-category accent tints |
 | 🧭 | **Hash routing** | Zero-config static deploy — no server rewrite rules needed |
 
@@ -113,7 +113,7 @@ graph TD
         subgraph Views["Views"]
             NAV["Navbar<br/>nav · search · cart · user menu"]
             HOME["Home"]
-            PROD["Products<br/>search · sort · tabs"]
+            PROD["Products<br/>search · sort · Category tabs"]
             DETAIL["ProductDetail<br/>qty · reviews · related"]
             CARTP["Cart"]
             CHECK["Checkout<br/>details · payment · coupon"]
@@ -309,7 +309,7 @@ order generates a `CS-XXXXXX` reference, clears the cart and shows a confirmatio
 **Hash routing** — all routes are `#/…`, so the built `dist/` folder can be dropped onto
 GitHub Pages, Netlify or S3 with **no** SPA rewrite rule.
 
-**Accessibility** — `role="tablist"` Tabs, `aria-pressed` toggles, `aria-modal`
+**Accessibility** — `role="tablist"` Category tabs, `aria-pressed` toggles, `aria-modal`
 auth dialog with Escape-to-close, `aria-live="polite"` toasts, visible focus rings, and a
 global `prefers-reduced-motion` override.
 
