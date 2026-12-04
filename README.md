@@ -40,7 +40,7 @@ curated for campus life.
 |:--:|:--:|
 | ![Cart](docs/screenshots/10-cart.png) | ![Checkout](docs/screenshots/13-checkout-filled.png) |
 
-### Auth & wishlist
+### Authentication & wishlist
 
 | Sign in | Wishlist |
 |:--:|:--:|
