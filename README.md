@@ -22,7 +22,7 @@ curated for campus life.
 
 ## 📸 Screenshots.
 
-### Landing page
+### Home page
 
 ![Home page](docs/screenshots/01-home-hero.png)
 
