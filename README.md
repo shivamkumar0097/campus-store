@@ -61,7 +61,7 @@ curated for campus life.
 | 🛍️ | **Catalogue** | 20 products across 4 categories — stationary, tech Accessories, textbooks, College merch |
 | 🔍 | **Live search** | Instant filter on product or category, with clear button |
 | ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
-| 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
+| 🗂️ | **Tabs** | Deep-linkable via `?category=`, shareable URLs |
 | 🛒 | **Cart** | Quantity stepper, remove, live subtotal + shipping logic |
 | 🎁 | **Free delivery meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
 | 💖 | **Wishlist** | Save any product in one tap, persisted per account |
@@ -309,7 +309,7 @@ order generates a `CS-XXXXXX` reference, clears the cart and shows a confirmatio
 **Hash routing** — all routes are `#/…`, so the built `dist/` folder can be dropped onto
 GitHub Pages, Netlify or S3 with **no** SPA rewrite rule.
 
-**Accessibility** — `role="tablist"` category tabs, `aria-pressed` toggles, `aria-modal`
+**Accessibility** — `role="tablist"` Tabs, `aria-pressed` toggles, `aria-modal`
 auth dialog with Escape-to-close, `aria-live="polite"` toasts, visible focus rings, and a
 global `prefers-reduced-motion` override.
 
