@@ -60,7 +60,7 @@ curated for campus life.
 |---|---|---|
 | 🛍️ | **Catalogue** | 20 products across 4 categories — stationary, tech Accessories, textbooks, College merch |
 | 🔍 | **Live search** | Instant filter on product or category, with clear button |
-| ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
+| ↕️ | **Sort options** | Most popular · Price low→high · Price high→low · Top rated |
 | 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
 | 🛒 | **Cart** | Quantity stepper, remove, live subtotal + shipping logic |
 | 🎁 | **Free delivery meter** | Progress bar nudging "add ₹X more for free campus delivery" (₹499+) |
