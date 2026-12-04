@@ -26,9 +26,9 @@ curated for campus life.
 
 ![Landing page](docs/screenshots/01-home-hero.png)
 
-### Product catalogue — search, filter & sort
+### Product Catalog — search, filter & sort
 
-![Catalogue](docs/screenshots/03-catalogue.png)
+![Catalog](docs/screenshots/03-Catalog.png)
 
 ### Product detail with reviews
 
@@ -48,9 +48,9 @@ curated for campus life.
 
 ### Mobile.
 
-| Home | Catalogue |
+| Home | Catalog |
 |:--:|:--:|
-| ![Mobile. home](docs/screenshots/15-Mobile.-home.png) | ![Mobile. catalogue](docs/screenshots/16-Mobile.-catalogue.png) | 
+| ![Mobile. home](docs/screenshots/15-Mobile.-home.png) | ![Mobile. Catalog](docs/screenshots/16-Mobile.-Catalog.png) | 
 
 ---
 
@@ -58,7 +58,7 @@ curated for campus life.
 
 | | Feature | Details |
 |---|---|---|
-| 🛍️ | **Catalogue** | 20 products across 4 categories — stationary, tech Accessories, textbooks, College merch |
+| 🛍️ | **Catalog** | 20 products across 4 categories — stationary, tech Accessories, textbooks, College merch |
 | 🔍 | **Live search** | Instant filter on product or category, with clear button |
 | ↕️ | **Sorting** | Most popular · Price low→high · Price high→low · Top rated |
 | 🗂️ | **Category tabs** | Deep-linkable via `?category=`, shareable URLs |
@@ -228,7 +228,7 @@ VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
 VITE_FIREBASE_APP_ID=your_app_id
 ```
 
-> **Tip:** the app works **without** Firebase — the catalogue, search, filters and product
+> **Tip:** the app works **without** Firebase — the Catalog, search, filters and product
 > pages all function. Only Sign in, cart, wishlist and checkout are gated. The auth modal
 > shows a *"Firebase setup needed"* banner when keys are missing.
 
@@ -270,7 +270,7 @@ campus-store/
 │   │   ├── ToastContext.jsx   # Toast queue
 │   │   └── WishlistContext.jsx
 │   ├── data/
-│   │   ├── products.js        # Catalogue seed
+│   │   ├── products.js        # Catalog seed
 │   │   └── reviews.js         # Reviews per category
 │   ├── hooks/
 │   │   └── useHashRoute.js    # ~20-line hash router
