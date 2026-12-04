@@ -34,7 +34,7 @@ curated for campus life.
 
 ![Product detail](docs/screenshots/06-product-detail.png)
 
-### Cart & checkout
+### Cart and checkout
 
 | Cart | Checkout |
 |:--:|:--:|
