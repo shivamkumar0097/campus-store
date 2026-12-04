@@ -2,7 +2,7 @@
 
 # ⚡ Campus Store
 
-**Everything campus. One shop.**
+**Everything campus. One storefront.**
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-campus--storee.netlify.app-00c7b8?style=flat-square&logo=netlify&logoColor=white)](https://campus-storee.netlify.app)
 [![Netlify Status](https://img.shields.io/badge/Netlify-Deploy%20%23prod-00c7b8?style=flat-square&logo=netlify&logoColor=white)](https://app.netlify.com/projects/campus-storee)
@@ -11,7 +11,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Auth-ffca28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-c8f75c?style=flat-square)](LICENSE)
 
-A student-first e-commerce shop — stationary, tech, textbooks and college merch,
+A student-first e-commerce storefront — stationary, tech, textbooks and college merch,
 curated for campus life.
 
 [🚀 Live Demo](https://campus-storee.netlify.app) · [🐛 Report Issue](https://github.com/shivamkumar0097/campus-store/issues) · [💬 Discussions](https://github.com/shivamkumar0097/campus-store/discussions)
@@ -105,7 +105,7 @@ graph TD
         subgraph Providers["Context Providers"]
             TOAST["ToastProvider<br/>toast queue · 2600ms"]
             AUTH["AuthProvider<br/>firebase auth · user state"]
-            SHOP["ShopProviders<br/>key = account uid"]
+            storefront["storefrontProviders<br/>key = account uid"]
             CART["CartProvider<br/>items · subtotal · shipping"]
             WISH["WishlistProvider<br/>saved ids"]
         end
@@ -132,8 +132,8 @@ graph TD
     end
 
     MAIN --> APP
-    APP --> TOAST --> AUTH --> SHOP
-    SHOP --> CART --> WISH
+    APP --> TOAST --> AUTH --> storefront
+    storefront --> CART --> WISH
     APP --> NAV & HOME & PROD & DETAIL & CARTP & CHECK & WISHP & FOOT
     APP --> MODAL
     APP --> ROUTE
@@ -171,15 +171,15 @@ sequenceDiagram
     C-->>N: count, subtotal, shipping
 ```
 
-### Shopping flow
+### storefrontping flow
 
 ```mermaid
 flowchart LR
-    HOME["#/<br/>Landing"] --> SHOP["#/products<br/>Browse · search · sort"]
-    SHOP --> DETAIL["#/product/:id<br/>Details · reviews"]
+    HOME["#/<br/>Landing"] --> storefront["#/products<br/>Browse · search · sort"]
+    storefront --> DETAIL["#/product/:id<br/>Details · reviews"]
     DETAIL --> CART["#/cart<br/>Qty · totals"]
     DETAIL --> WISH["#/wishlist<br/>Save for later"]
-    SHOP --> WISH
+    storefront --> WISH
     CART --> CHECKOUT["#/checkout<br/>Details · payment · coupon"]
     CHECKOUT -->|Place order| DONE["Confirmation<br/>CS-XXXXXX · 24-48h"]
     CHECKOUT -->|Back| CART
