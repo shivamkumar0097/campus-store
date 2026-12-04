@@ -42,7 +42,7 @@ curated for campus life.
 
 ### Authentication & wishlist
 
-| Sign-in | Wishlist |
+| Sign in | Wishlist |
 |:--:|:--:|
 | ![Auth modal](docs/screenshots/07-auth-modal.png) | ![Wishlist](docs/screenshots/14-wishlist.png) |
 
@@ -162,7 +162,7 @@ sequenceDiagram
     N->>A: requireAuth()
     alt Not signed in
         A-->>N: throw → open AuthModal
-        U->>A: Sign-in (email / Google)
+        U->>A: Sign in (email / Google)
         A-->>N: user { uid }
     end
     N->>C: addItem(product)
@@ -200,7 +200,7 @@ flowchart LR
 ### Prerequisites
 
 - Node.js **18+**
-- A free [Firebase](https://console.firebase.google.com) project (only for sign-in)
+- A free [Firebase](https://console.firebase.google.com) project (only for Sign in)
 
 ### 1. Clone & install
 
@@ -229,12 +229,12 @@ VITE_FIREBASE_APP_ID=your_app_id
 ```
 
 > **Tip:** the app works **without** Firebase — the catalogue, search, filters and product
-> pages all function. Only sign-in, cart, wishlist and checkout are gated. The auth modal
+> pages all function. Only Sign in, cart, wishlist and checkout are gated. The auth modal
 > shows a *"Firebase setup needed"* banner when keys are missing.
 
-### 3. Enable sign-in providers
+### 3. Enable Sign in providers
 
-In Firebase Console → **Authentication** → **Sign-in method**:
+In Firebase Console → **Authentication** → **Sign in method**:
 
 - ✅ **Email/Password**
 - ✅ **Google** (add your deployment domain to *Authorized domains*)
@@ -259,7 +259,7 @@ campus-store/
 │   └── products/              # 20 product photos
 ├── src/
 │   ├── components/
-│   │   ├── AuthModal.jsx      # Split-panel Sign-in / sign up
+│   │   ├── AuthModal.jsx      # Split-panel Sign in / sign up
 │   │   ├── Footer.jsx
 │   │   ├── Icons.jsx          # Inline SVG icon set
 │   │   ├── Navbar.jsx
