@@ -54,7 +54,7 @@ curated for campus life.
 
 ---
 
-## ✨ Features
+## ✨ Feature list
 
 | | Feature | Details |
 |---|---|---|
