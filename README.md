@@ -11,7 +11,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Auth-ffca28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-c8f75c?style=flat-square)](LICENSE)
 
-A student-first e-commerce storefront — stationary, tech, textbooks and college merch,
+A student-first ecommerce storefront — stationary, tech, textbooks and college merch,
 curated for campus life.
 
 [🚀 Live Demo](https://campus-storee.netlify.app) · [🐛 Report Issue](https://github.com/shivamkumar0097/campus-store/issues) · [💬 Discussions](https://github.com/shivamkumar0097/campus-store/discussions)
