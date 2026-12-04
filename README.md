@@ -46,11 +46,11 @@ curated for campus life.
 |:--:|:--:|
 | ![Auth modal](docs/screenshots/07-auth-modal.png) | ![Wishlist](docs/screenshots/14-wishlist.png) |
 
-### Mobile
+### Mobile.
 
 | Home | Catalogue |
 |:--:|:--:|
-| ![Mobile home](docs/screenshots/15-mobile-home.png) | ![Mobile catalogue](docs/screenshots/16-mobile-catalogue.png) |
+| ![Mobile home](docs/screenshots/15-mobile-home.png) | ![Mobile catalogue](docs/screenshots/16-mobile-catalogue.png) | 
 
 ---
 
