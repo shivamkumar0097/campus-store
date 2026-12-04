@@ -26,7 +26,7 @@ curated for campus life.
 
 ![Landing page](docs/screenshots/01-home-hero.png)
 
-### Product catalogue — search filter sort
+### Product catalogue — search, filter & sort
 
 ![Catalogue](docs/screenshots/03-catalogue.png)
 
