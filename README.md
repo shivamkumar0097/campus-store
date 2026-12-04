@@ -42,7 +42,7 @@ curated for campus life.
 
 ### Authentication & wishlist
 
-| Sign in | Wishlist |
+| Sign-in | Wishlist |
 |:--:|:--:|
 | ![Auth modal](docs/screenshots/07-auth-modal.png) | ![Wishlist](docs/screenshots/14-wishlist.png) |
 
@@ -162,7 +162,7 @@ sequenceDiagram
     N->>A: requireAuth()
     alt Not signed in
         A-->>N: throw → open AuthModal
-        U->>A: Sign in (email / Google)
+        U->>A: Sign-in (email / Google)
         A-->>N: user { uid }
     end
     N->>C: addItem(product)
@@ -259,7 +259,7 @@ campus-store/
 │   └── products/              # 20 product photos
 ├── src/
 │   ├── components/
-│   │   ├── AuthModal.jsx      # Split-panel sign in / sign up
+│   │   ├── AuthModal.jsx      # Split-panel Sign-in / sign up
 │   │   ├── Footer.jsx
 │   │   ├── Icons.jsx          # Inline SVG icon set
 │   │   ├── Navbar.jsx
