@@ -105,7 +105,7 @@ graph TD
         subgraph Providers["Context Providers"]
             TOAST["ToastProvider<br/>toast queue · 2600ms"]
             AUTH["AuthProvider<br/>firebase auth · user state"]
-            storefront["StorefrontProviders<br/>key = account uid"]
+            shopping["StorefrontProviders<br/>key = account uid"]
             CART["CartProvider<br/>items · subtotal · shipping"]
             WISH["WishlistProvider<br/>saved ids"]
         end
