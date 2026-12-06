@@ -75,7 +75,7 @@ curated for campus life.
 
 ---
 
-## 🛠️ tech Stack
+## 🛠️ Tech Stack
 
 ```
 Frontend   React 19.3 · React DOM 19.3
