@@ -176,7 +176,7 @@ sequenceDiagram
 ```mermaid
 flowchart LR
     HOME["#/<br/>Landing"] --> shopping["#/products<br/>Browse · search · sort"]
-    storefront --> DETAIL["#/product/:id<br/>Details · reviews"]
+    shopping --> DETAIL["#/product/:id<br/>Details · reviews"]
     DETAIL --> CART["#/cart<br/>Qty · totals"]
     DETAIL --> WISH["#/wishlist<br/>Save for later"]
     storefront --> WISH
