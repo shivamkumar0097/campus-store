@@ -133,7 +133,7 @@ graph TD
 
     MAIN --> APP
     APP --> TOAST --> AUTH --> shopping
-    storefront --> CART --> WISH
+    shopping --> CART --> WISH
     APP --> NAV & HOME & PROD & DETAIL & CARTP & CHECK & WISHP & FOOT
     APP --> MODAL
     APP --> ROUTE
