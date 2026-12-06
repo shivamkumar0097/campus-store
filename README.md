@@ -28,7 +28,7 @@ curated for campus life.
 
 ### Product catalogue — search, filter & sort
 
-![Catalogue](docs/screenshots/03-Catalogue.png)
+![Catalogue](docs/screenshots/03-catalogue.png)
 
 ### Product detail with reviews
 
