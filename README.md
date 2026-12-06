@@ -171,7 +171,7 @@ sequenceDiagram
     C-->>N: count, subtotal, shipping
 ```
 
-### storefrontping flow
+### Shopping flow
 
 ```mermaid
 flowchart LR
