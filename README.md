@@ -50,7 +50,7 @@ curated for campus life.
 
 | Home | Catalogue |
 |:--:|:--:|
-| ![Mobile home](docs/screenshots/15-mobile-home.png) | ![Mobile catalogue](docs/screenshots/16-Mobile.-Catalogue.png) | 
+| ![Mobile home](docs/screenshots/15-mobile-home.png) | ![Mobile catalogue](docs/screenshots/16-mobile-catalogue.png) | 
 
 ---
 
