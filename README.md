@@ -179,7 +179,7 @@ flowchart LR
     shopping --> DETAIL["#/product/:id<br/>Details · reviews"]
     DETAIL --> CART["#/cart<br/>Qty · totals"]
     DETAIL --> WISH["#/wishlist<br/>Save for later"]
-    storefront --> WISH
+    shopping --> WISH
     CART --> CHECKOUT["#/checkout<br/>Details · payment · coupon"]
     CHECKOUT -->|Place order| DONE["Confirmation<br/>CS-XXXXXX · 24-48h"]
     CHECKOUT -->|Back| CART
