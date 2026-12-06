@@ -20,7 +20,7 @@ curated for campus life.
 
 ---
 
-## 📸 Screenshots.
+## 📸 Screenshots
 
 ### Landing page
 
